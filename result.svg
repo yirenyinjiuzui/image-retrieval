@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="325" viewBox="0 0 940 325" role="img" aria-labelledby="title desc">
+<title id="title">Where did the final boxes come from?</title><desc id="desc">600 target instances across the top ten results per query</desc>
+<rect width="940" height="325" rx="14" fill="#f1f5fb"/>
+<g font-family="Segoe UI, Helvetica, sans-serif" fill="#102743">
+<text x="33" y="51" font-size="30" font-weight="700">Where did the final boxes come from?</text>
+<text x="33" y="87" font-size="21" fill="#415971">600 target instances across the top ten results per query</text>
+<text x="33" y="147" font-size="23">SIFT + RANSAC</text><rect x="286" y="122" width="460" height="32" rx="4" fill="#dfe7f1"/><rect x="286" y="122" width="324.300" height="32" rx="4" fill="#107869"/><text text-anchor="end" x="902" y="147" font-size="24" font-weight="700">423</text>
+<text x="33" y="208" font-size="23">MobileSAM</text><rect x="286" y="183" width="460" height="32" rx="4" fill="#dfe7f1"/><rect x="286" y="183" width="134.167" height="32" rx="4" fill="#3968a0"/><text text-anchor="end" x="902" y="208" font-size="24" font-weight="700">175</text>
+<text x="33" y="269" font-size="23">Coarse fallback</text><rect x="286" y="244" width="460" height="32" rx="4" fill="#dfe7f1"/><rect x="286" y="244" width="1.533" height="32" rx="4" fill="#745b9e"/><text text-anchor="end" x="902" y="269" font-size="24" font-weight="700">2</text>
+</g></svg>
