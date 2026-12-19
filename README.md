@@ -1,12 +1,14 @@
 # Instance Search
 
-**Can you find two specific posters in the same scene?** Try the [offline gallery](demo.html) to see how feature matches change an image ranking. Then compare two retrieval pipelines from my [28,493-image study](#the-original-study).
+**Can you find two specific posters in the same scene?** Try the [interactive gallery](https://yirenyinjiuzui.github.io/image-retrieval/) to see how feature matches change an image ranking. Then compare two retrieval pipelines from my [28,493-image study](#the-original-study).
 
 ![A search for ALTO and TIDE returns two scenes with both posters. The next result contains a similar red print.](preview.png)
 
 ## Try the demo
 
-Download the repository as a ZIP, extract it and open `demo.html` in a browser. Switch between English and Chinese, select a query and compare **First pass** with **After geometry**. Python computed both rankings in advance. The viewer works offline.
+[Open the live demo](https://yirenyinjiuzui.github.io/image-retrieval/) in English or Chinese. Select a query and compare **First pass** with **After geometry**. Python computed both rankings in advance.
+
+For offline use, [download the ZIP](https://codeload.github.com/yirenyinjiuzui/image-retrieval/zip/refs/heads/main), extract it and open `demo.html` in a browser.
 
 - **Two objects.** Select **ALTO + TIDE**. Scenes 03 and 12 contain both posters in different positions. In Scene 08, the red DUNE print resembles ALTO. The dashed box shows a coarse region where keypoint verification failed.
 - **A small target.** Select **ALTO** and watch Scene 10 move from seventh to fourth in the bundled example. Matching keypoints help recover a small, tilted poster.
